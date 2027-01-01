@@ -1,0 +1,14 @@
+{
+  "id": "KAGGLE_USERNAME/market-risk-var-forecasting",
+  "title": "Market Risk: GARCH Volatility, VaR and Backtesting",
+  "code_file": "../notebooks/analysis.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
